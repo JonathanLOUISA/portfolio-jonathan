@@ -772,3 +772,134 @@ footer {
         border-top: 1px solid var(--border);
     }
 }
+
+/* Page projets */
+
+.projets-container {
+    padding-top: 52px;
+}
+
+.projets-container .section-heading {
+    margin-bottom: 28px;
+}
+
+.projets-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.projet-card {
+    min-height: 560px;
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.projet-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(70, 199, 190, 0.5);
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.32);
+}
+
+.projet-image {
+    height: 240px;
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.projet-content {
+    padding: 26px;
+}
+
+.projet-type {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #06111f;
+    background-color: var(--orange);
+    padding: 5px 9px;
+    border-radius: 6px;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.projet-content h2 {
+    color: var(--cyan);
+    margin-bottom: 14px;
+    font-size: 1.55rem;
+    line-height: 1.2;
+}
+
+.projet-content p + p {
+    margin-top: 12px;
+}
+
+.projet-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.projet-tags span {
+    color: var(--text);
+    background-color: var(--surface-light);
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.projet-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 42px;
+    margin-top: 22px;
+    padding: 10px 18px;
+    color: #06111f;
+    background-color: var(--cyan);
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.projet-link:hover {
+    color: #06111f;
+    background-color: var(--orange);
+}
+
+@media (max-width: 900px) {
+    .projets-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .projet-card {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 520px) {
+    .projets-container {
+        padding-top: 36px;
+    }
+
+    .projet-image {
+        height: 190px;
+    }
+
+    .projet-content {
+        padding: 22px;
+    }
+
+    .projet-content h2 {
+        font-size: 1.35rem;
+    }
+}
